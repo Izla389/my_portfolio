@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Izla Izzath | Personal Portfolio</title>
+  <meta name="description"
+    content="Personal portfolio of Izz — showcasing projects, skills, and a passion for creating meaningful digital experiences." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <!-- EmailJS SDK -->
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+
+<body>
+
+  <!-- ── NAV ── -->
+  <header class="nav-header" id="nav-header">
+    <nav class="nav-inner">
+      <a href="#hero" class="nav-logo" style="font-size: 24px;">Izla Izzath <span class="dot">.</span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="#contact" class="btn btn-sm nav-cta">Hire Me</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ── HERO ── -->
+  <section id="hero" class="hero">
+    <div class="hero-bg">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Available for work
+      </div>
+      <h3 class="hero-title">
+        Hi, I'm <span class="gradient-text">Izla Izzath</span><br />
+        I build things<br />
+        for the <span class="underline-accent">web.</span>
+      </h3>
+      <p class="hero-subtitle">
+        A passionate developer crafting beautiful, performant, and accessible digital experiences that leave a lasting
+        impression.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">
+          View My Work
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" viewBox="0 0 24 24"
+            stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+          </svg>
+        </a>
+        <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+      </div>
+
+      <div class="hero-socials">
+        <!-- LinkedIn -->
+        <a href="https://www.linkedin.com/in/izla-izzath" target="_blank" rel="noopener" class="hero-social-btn"
+          id="hero-linkedin" aria-label="LinkedIn">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+          </svg>
+        </a>
+        <!-- Gmail -->
+        <a href="mailto:izalizzath@gmail.com" class="hero-social-btn" id="hero-gmail" aria-label="Gmail">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 010 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L12 9.64l8.073-6.147C21.69 2.28 24 3.434 24 5.457z" />
+          </svg>
+        </a>
+        <!-- WhatsApp -->
+        <a href="https://wa.me/94718020442" target="_blank" rel="noopener" class="hero-social-btn" id="hero-whatsapp"
+          aria-label="WhatsApp">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+          </svg>
+        </a>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ── ABOUT ── -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">About Me</span>
+        <h2 class="section-title">Crafting code with <span class="gradient-text">purpose</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-image-wrap reveal">
+          <div class="about-image-accent"></div>
+          <div class="about-image-box">
+            <div class="about-photo-wrap">
+              <img src="photo.jpeg" alt="Izla Izzath" class="about-photo"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="about-avatar" style="display:none;">
+                <div class="avatar-initials">IZLA</div>
+              </div>
+            </div>
+            <div class="about-card-badge">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" viewBox="0 0 24 24"
+                stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z" />
+              </svg>
+              Full-Stack Developer
+            </div>
+          </div>
+          <div class="floating-tag tag-1">HTML / CSS</div>
+          <div class="floating-tag tag-2">React</div>
+          <div class="floating-tag tag-3">Node.js</div>
+        </div>
+        <div class="about-text reveal">
+          <p class="about-lead">I’m a full-Stack Developer building reliable software and clean, user-friendly web
+            interfaces.</p>
+          <p class="about-body">With a strong foundation in modern web technologies, I specialise in building end-to-end
+            applications that are not only functional but delightful to use. I believe great software is born at the
+            intersection of technical excellence and thoughtful design.</p>
+          <p class="about-body">When I'm not coding, you'll find me exploring new technologies, contributing to
+            open-source projects, or sketching out ideas for my next side project.</p>
+          <div class="about-chips">
+            <span class="chip"> Problem Solver</span>
+            <span class="chip"> Design-Oriented</span>
+            <span class="chip"> Fast Learner</span>
+            <span class="chip"> Team Player</span>
+          </div>
+          <div class="about-btns">
+            <a href="#contact" class="btn btn-primary">Let's Collaborate</a>
+            <a href="cv.pdf" download="Izla_Izzath_CV.pdf" class="btn btn-ghost btn-cv" id="cv-download">
+              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" viewBox="0 0 24 24"
+                stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round"
+                  d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+              </svg>
+              Download CV
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SKILLS ── -->
+  <section id="skills" class="section skills-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Skills</span>
+        <h2 class="section-title">My <span class="gradient-text">toolkit</span></h2>
+        <p class="section-subtitle">Technologies and tools I work with to bring ideas to life</p>
+      </div>
+      <div class="skills-grid">
+        <!-- Category cards -->
+        <div class="skill-card reveal">
+          <div class="skill-card-icon frontend-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="none" viewBox="0 0 24 24"
+              stroke="currentColor" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+            </svg>
+          </div>
+          <h3 class="skill-card-title">Frontend</h3>
+          <ul class="skill-list">
+            <li class="skill-item">
+              <span class="skill-name">HTML / CSS</span>
+              <div class="skill-bar">
+                <div class="skill-fill" data-pct="95"></div>
+              </div>
+              <span class="skill-pct">95%</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-name">JavaScript</span>
+              <div class="skill-bar">
+                <div class="skill-fill" data-pct="90"></div>
+              </div>
+              <span class="skill-pct">90%</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-name">React</span>
+              <div class="skill-bar">
+                <div class="skill-fill" data-pct="85"></div>
+              </div>
+              <span class="skill-pct">85%</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-name">TypeScript</span>
+              <div class="skill-bar">
+                <div class="skill-fill" data-pct="75"></div>
+              </div>
+              <span class="skill-pct">75%</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-card-icon backend-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="none" viewBox="0 0 24 24"
+              stroke="currentColor" stroke-width="1.5">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2m-2-4h.01M17 16h.01" />
+            </svg>
+          </div>
+          <h3 class="skill-card-title">Backend</h3>
+          <ul class="skill-list">
+            <li class="skill-item">
+              <span class="skill-name">Node.js</span>
+              <div class="skill-bar">
+                <div class="skill-fill" data-pct="85"></div>
+              </div>
+              <span class="skill-pct">85%</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-name">Express.js</span>
+              <div class="skill-bar">
+                <div class="skill-fill" data-pct="80"></div>
+              </div>
+              <span class="skill-pct">80%</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-name">Python</span>
+              <div class="skill-bar">
+                <div class="skill-fill" data-pct="70"></div>
+              </div>
+              <span class="skill-pct">70%</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-name">REST APIs</span>
+              <div class="skill-bar">
+                <div class="skill-fill" data-pct="90"></div>
+              </div>
+              <span class="skill-pct">90%</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="skill-card reveal">
+          <div class="skill-card-icon db-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="none" viewBox="0 0 24 24"
+              stroke="currentColor" stroke-width="1.5">
+              <ellipse cx="12" cy="5" rx="9" ry="3" />
+              <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3" />
+              <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5" />
+            </svg>
+          </div>
+          <h3 class="skill-card-title">Database & Tools</h3>
+          <ul class="skill-list">
+            <li class="skill-item">
+              <span class="skill-name">MongoDB</span>
+              <div class="skill-bar">
+                <div class="skill-fill" data-pct="80"></div>
+              </div>
+              <span class="skill-pct">80%</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-name">MySQL</span>
+              <div class="skill-bar">
+                <div class="skill-fill" data-pct="75"></div>
+              </div>
+              <span class="skill-pct">75%</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-name">Git & GitHub</span>
+              <div class="skill-bar">
+                <div class="skill-fill" data-pct="85"></div>
+              </div>
+              <span class="skill-pct">85%</span>
+            </li>
+            <li class="skill-item">
+              <span class="skill-name">Docker</span>
+              <div class="skill-bar">
+                <div class="skill-fill" data-pct="60"></div>
+              </div>
+              <span class="skill-pct">60%</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tech-badges reveal">
+        <span class="tech-badge">React</span>
+        <span class="tech-badge">Next.js</span>
+        <span class="tech-badge">Tailwind</span>
+        <span class="tech-badge">Vite</span>
+        <span class="tech-badge">Node.js</span>
+        <span class="tech-badge">MongoDB</span>
+        <span class="tech-badge">Firebase</span>
+        <span class="tech-badge">Figma</span>
+        <span class="tech-badge">VS Code</span>
+        <span class="tech-badge">Git</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PROJECTS ── -->
+  <section id="projects" class="section projects-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Projects</span>
+        <h2 class="section-title">Featured <span class="gradient-text">work</span></h2>
+        <p class="section-subtitle">A selection of projects I'm proud of</p>
+      </div>
+
+      <div class="projects-grid projects-grid-2col">
+
+        <!-- ── Project 1: Internship & Career Hub ── -->
+        <article class="project-card reveal">
+          <div class="project-card-inner">
+            <!-- PROJECT SCREENSHOT: replace src with your image path e.g. "images/proj1.png" -->
+            <div class="project-img project-img-1">
+              <img src="" alt="Internship & Career Development Hub screenshot" class="project-screenshot"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="project-mockup">
+                <div class="mockup-bar"><span></span><span></span><span></span></div>
+                <div class="mockup-body">
+                  <div class="mockup-line w-80"></div>
+                  <div class="mockup-line w-60"></div>
+                  <div class="mockup-line w-90"></div>
+                  <div class="mockup-grid">
+                    <div class="mockup-card"></div>
+                    <div class="mockup-card"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="project-category">Full Stack · AI</span>
+                <span class="project-year">2025</span>
+              </div>
+              <h3 class="project-title">Internship &amp; Career Development Hub</h3>
+              <p class="project-desc">Full-stack platform connecting students, employers and admins with job postings,
+                application tracking, and AI-powered CV analysis &amp; job recommendations. Built admin module with
+                analytics dashboard, user management and job-approval workflow.</p>
+              <div class="project-tags">
+                <span class="tag">React</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">MySQL</span>
+                <span class="tag">JWT</span>
+                <span class="tag">AI</span>
+              </div>
+              <div class="project-links">
+                <!-- LIVE DEMO LINK: replace href with your live URL -->
+                <a href="https://YOUR-LIVE-DEMO-URL-1" target="_blank" rel="noopener" class="project-link-btn"
+                  id="proj1-live" title="Live Demo">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" fill="none" viewBox="0 0 24 24"
+                    stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                      d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                  </svg>
+                  Live Demo
+                </a>
+                <!-- GITHUB LINK: replace href with your repo URL -->
+                <a href="https://github.com/Izla389/YOUR-REPO-1" target="_blank" rel="noopener"
+                  class="project-link-btn project-link-gh" id="proj1-gh" title="GitHub">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
+                    fill="currentColor">
+                    <path
+                      d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
+                  </svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- ── Project 2: Ecomica Book E-Commerce ── -->
+        <article class="project-card reveal">
+          <div class="project-card-inner">
+            <!-- PROJECT SCREENSHOT: replace src with your image path e.g. "images/proj2.png" -->
+            <div class="project-img project-img-2">
+              <img src="" alt="Ecomica Book E-Commerce screenshot" class="project-screenshot"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="project-mockup small">
+                <div class="mockup-bar"><span></span><span></span><span></span></div>
+                <div class="mockup-body">
+                  <div class="mockup-line w-70"></div>
+                  <div class="mockup-line w-50"></div>
+                  <div class="mockup-line w-80"></div>
+                  <div class="mockup-grid">
+                    <div class="mockup-card"></div>
+                    <div class="mockup-card"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="project-category">Full Stack · E-Commerce</span>
+                <span class="project-year">2025</span>
+              </div>
+              <h3 class="project-title">Ecomica – Book E-Commerce Platform</h3>
+              <p class="project-desc">Role-based online bookstore (buyer, seller, admin) with search &amp; filtering,
+                cart, wishlist, multi-step checkout with promo codes, order tracking and verified-purchase reviews.
+                Includes seller analytics and admin moderation.</p>
+              <div class="project-tags">
+                <span class="tag">React</span>
+                <span class="tag">TypeScript</span>
+                <span class="tag">Spring Boot</span>
+                <span class="tag">MongoDB</span>
+                <span class="tag">JWT</span>
+              </div>
+              <div class="project-links">
+                <!-- LIVE DEMO LINK: replace href with your live URL -->
+                <a href="https://YOUR-LIVE-DEMO-URL-2" target="_blank" rel="noopener" class="project-link-btn"
+                  id="proj2-live" title="Live Demo">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" fill="none" viewBox="0 0 24 24"
+                    stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                      d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                  </svg>
+                  Live Demo
+                </a>
+                <!-- GITHUB LINK: replace href with your repo URL -->
+                <a href="https://github.com/Izla389/YOUR-REPO-2" target="_blank" rel="noopener"
+                  class="project-link-btn project-link-gh" id="proj2-gh" title="GitHub">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
+                    fill="currentColor">
+                    <path
+                      d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
+                  </svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- ── Project 3: Attendance Monitoring System ── -->
+        <article class="project-card reveal">
+          <div class="project-card-inner">
+            <!-- PROJECT SCREENSHOT: replace src with your image path e.g. "images/proj3.png" -->
+            <div class="project-img project-img-3">
+              <img src="" alt="Attendance Monitoring System screenshot" class="project-screenshot"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="project-mockup small">
+                <div class="mockup-bar"><span></span><span></span><span></span></div>
+                <div class="mockup-body">
+                  <div class="mockup-line w-90"></div>
+                  <div class="mockup-line w-60"></div>
+                  <div class="mockup-line w-75"></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="project-category">Web App · Deployed</span>
+                <span class="project-year">2025</span>
+              </div>
+              <h3 class="project-title">Attendance Monitoring System</h3>
+              <p class="project-desc">Web-based attendance system with separate frontend and backend to record and
+                monitor student attendance in real time. Deployed live on Vercel for instant access.</p>
+              <div class="project-tags">
+                <span class="tag">Web App</span>
+                <span class="tag">Vercel</span>
+              </div>
+              <div class="project-links">
+                <!-- LIVE DEMO LINK: replace href with your live URL -->
+                <a href="https://YOUR-LIVE-DEMO-URL-3" target="_blank" rel="noopener" class="project-link-btn"
+                  id="proj3-live" title="Live Demo">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" fill="none" viewBox="0 0 24 24"
+                    stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                      d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                  </svg>
+                  Live Demo
+                </a>
+                <!-- GITHUB LINK: replace href with your repo URL -->
+                <a href="https://github.com/Izla389/YOUR-REPO-3" target="_blank" rel="noopener"
+                  class="project-link-btn project-link-gh" id="proj3-gh" title="GitHub">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
+                    fill="currentColor">
+                    <path
+                      d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
+                  </svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- ── Project 4: Sim Botic Desktop App ── -->
+        <article class="project-card reveal">
+          <div class="project-card-inner">
+            <!-- PROJECT SCREENSHOT: replace src with your image path e.g. "images/proj4.png" -->
+            <div class="project-img project-img-4">
+              <img src="" alt="Sim Botic Desktop App screenshot" class="project-screenshot"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <div class="project-mockup small">
+                <div class="mockup-bar"><span></span><span></span><span></span></div>
+                <div class="mockup-body">
+                  <div class="mockup-line w-80"></div>
+                  <div class="mockup-line w-55"></div>
+                  <div class="mockup-line w-70"></div>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="project-category">Desktop App · UI/UX</span>
+                <span class="project-year">2024</span>
+              </div>
+              <h3 class="project-title">Sim Botic – Desktop Application</h3>
+              <p class="project-desc">Designed the UI/UX prototype in Axure RP, then built the desktop app in C# with
+                Windows Forms. Features login validation and smooth screen navigation across dashboard, game board and
+                scoreboard.</p>
+              <div class="project-tags">
+                <span class="tag">C#</span>
+                <span class="tag">Windows Forms</span>
+                <span class="tag">Guna.UI2</span>
+                <span class="tag">Axure RP</span>
+              </div>
+              <div class="project-links">
+                <!-- LIVE DEMO / PREVIEW LINK: replace href with your preview URL -->
+                <a href="https://YOUR-PREVIEW-URL-4" target="_blank" rel="noopener" class="project-link-btn"
+                  id="proj4-live" title="Preview">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" fill="none" viewBox="0 0 24 24"
+                    stroke="currentColor" stroke-width="2">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                      d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                  </svg>
+                  Preview
+                </a>
+                <!-- GITHUB LINK: replace href with your repo URL -->
+                <a href="https://github.com/Izla389/YOUR-REPO-4" target="_blank" rel="noopener"
+                  class="project-link-btn project-link-gh" id="proj4-gh" title="GitHub">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
+                    fill="currentColor">
+                    <path
+                      d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
+                  </svg>
+                  GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="projects-cta reveal">
+        <a href="https://github.com/Izla389" target="_blank" rel="noopener" class="btn btn-ghost" id="github-profile">
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
+          </svg>
+          See All on GitHub
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ── CONTACT ── -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Contact</span>
+        <h2 class="section-title">Let's <span class="gradient-text">connect</span></h2>
+        <p class="section-subtitle">Have a project in mind or just want to say hi?</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="contact-intro">
+            <p>I'm always open to discussing new opportunities, collaborating on exciting projects, or just having a
+              conversation about tech. Drop me a message!</p>
+          </div>
+          <div class="contact-details">
+            <a href="mailto:izalizzath@gmail.com" class="contact-item" id="email-link">
+              <div class="contact-icon email-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" viewBox="0 0 24 24"
+                  stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                </svg>
+              </div>
+              <div>
+                <span class="contact-label">Email</span>
+                <span class="contact-value">izalizzath@gmail.com</span>
+              </div>
+            </a>
+            <a href="https://www.linkedin.com/in/izla-izzath" target="_blank" class="contact-item" id="linkedin-link">
+              <div class="contact-icon linkedin-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                </svg>
+              </div>
+              <div>
+                <span class="contact-label">LinkedIn</span>
+                <span class="contact-value">https://www.linkedin.com/in/izla-izzath</span>
+              </div>
+            </a>
+            <a href="https://github.com" target="_blank" class="contact-item" id="github-link">
+              <div class="contact-icon github-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z" />
+                </svg>
+              </div>
+              <div>
+                <span class="contact-label">GitHub</span>
+                <span class="contact-value">github.com/Izla389</span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contact-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name" class="form-label">Name</label>
+              <input type="text" id="name" name="name" class="form-input" placeholder="Your name" required />
+            </div>
+            <div class="form-group">
+              <label for="email" class="form-label">Email</label>
+              <input type="email" id="email" name="email" class="form-input" placeholder="your@email.com" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject" class="form-label">Subject</label>
+            <input type="text" id="subject" name="subject" class="form-input" placeholder="Project inquiry" />
+          </div>
+          <div class="form-group">
+            <label for="message" class="form-label">Message</label>
+            <textarea id="message" name="message" class="form-input form-textarea"
+              placeholder="Tell me about your project..." rows="5" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary full-width" id="form-submit">
+            Send Message
+
+          </button>
+          <div class="form-msg" id="form-msg"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">&copy; <span id="year"></span> Izla Izzath </p>
+      <div class="footer-links">
+        <a href="#hero" class="footer-link">Home</a>
+        <a href="#about" class="footer-link">About</a>
+        <a href="#projects" class="footer-link">Projects</a>
+        <a href="#contact" class="footer-link">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
